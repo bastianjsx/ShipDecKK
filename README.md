@@ -7,6 +7,11 @@ ShipDeck is a yacht business website that showcases luxury yachts for sale, prov
 
 ---
 
+## Preview 
+<img src="./assets/home_page.png" width="800" alt="Home Page">
+<img src="./assets/gallery_page.png" width="800" alt="Gallery Page">
+---
+
 ## Features
 
 - **Yacht Showcase and Catalog** – Displaying yachts available for customers.
